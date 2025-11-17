@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgba(68, 136, 209, 0.9);
+}
+
+h1{
+    text-align: center; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    color: rgba(3, 40, 80, 0.9);
+    padding-top: 60px;
+}
+
+.logo img{
+    width: auto;
+    height: auto;
+}
+
+.main-nav {
+    background-color: #0288d1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 60px;
+    padding-bottom: 10px;
+    padding-top: 10px;;
+}
+
+.main-nav ul{
+    list-style-type: none; 
+    gap: 45px;
+    display: flex;
+    font-size: 20px;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: rgba(3, 40, 80, 0.9);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+#desc{
+    margin-top: 30px;
+    margin-left: 30px; 
+    margin-right: 30px;
+    padding: 50px 50px;
+    text-align: center;
+    color: white;
+    font-size: 25px;;
+}
+
+.btn{
+    margin-top: 80px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: center;
+}
+.btn button{
+    border-radius: 30px;
+    border: 0;
+    padding: 15px 70px;
+    font-size: medium;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 20px;
+    transition: all 0.5s ease;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+    letter-spacing: 1.5px;
+}
+
+.btn button:hover{
+    letter-spacing: 3px;
+    color: hsl(207, 18%, 90%);
+    background-color: hsl(222, 70%, 54%);
+    box-shadow: rgb(34, 49, 99) 0px 7px 29px 0px;
+}
+
+.btn button:active {
+    letter-spacing: 3px;
+    background-color: hsl(222, 70%, 54%);
+    color: hsl(0, 0%, 100%);
+    box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+    transform: translateY(10px);
+    transition: 100ms;
+}
+
+.category{
+    background-color: aquamarine;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+    gap: 20px
+}
+
+.filterbox {
+    display: flex;
+    gap: 40px;          
+    margin-left: 20px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+.filter-box, .filter2-box, .price-filter{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    width: 200px;   
+    gap:10px; 
+    cursor: pointer;
+}
+
+.price-filter {
+    padding: 10px;
+    width: 180px;
+    margin-left: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
